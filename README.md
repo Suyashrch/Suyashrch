@@ -2,7 +2,7 @@
 
 ### 📊 Equity Research · Risk · Fund Services | Dublin, Ireland 🇮🇪
 
-I have an **MSc in Finance from Dublin City University** and hands-on experience in financial research and due diligence at **Morningstar** and **Acuity Knowledge Partners (BNY Mellon team)**. I love digging into financial statements, building valuation models and finding ways to make repetitive work faster. 🚀
+I have an **MSc in Finance from Dublin City University** and hands-on experience in financial research and due diligence at **Morningstar** and **Acuity Knowledge Partners (now Acuity Analytics, BNY Mellon team)**. I love digging into financial statements, building valuation models and finding ways to make repetitive work faster. 🚀
 
 📍 Based in Dublin &nbsp;·&nbsp; ✅ Stamp 1G, no sponsorship needed for 2 years &nbsp;·&nbsp; 🟢 Available immediately
 
@@ -10,16 +10,16 @@ I have an **MSc in Finance from Dublin City University** and hands-on experience
 
 ## 💼 Experience
 
-**🏦 Analyst, Financial Marketing Services** - Acuity Knowledge Partners, embedded in BNY Mellon's team *(Apr 2024 - Feb 2025)*
+**🏦 Analyst, Financial Marketing Services** - Acuity Knowledge Partners (now Acuity Analytics), embedded in BNY Mellon's team *(Apr 2024 - Feb 2025)*
 - 📝 Completed 4-5 due diligence questionnaires a week (up to 30 questions each) for global banks and asset managers
-- 🤝 Worked directly with clients and subject-matter experts to meet tight compliance deadlines
+- 🤝 Worked directly with clients and subject matter experts to meet tight compliance deadlines
 
 **⭐ Data Research Analyst** - Morningstar, Mumbai *(Oct 2022 - Dec 2023)*
 - 📑 Worked through at least 8 company filings a day across countries and industries, translating non-English filings and extracting key data
 - 💊 Covered healthcare on the Industry Specific Metrics team: pharma, biotech, hospitals and drug R&D
 - 🏆 Named **"Star of the Quarter"** for 100% accuracy with zero errors over a full quarter
 - ⚙️ Proposed an automation tool for share calculations that a colleague built and leadership approved
-- 🔍 Selected for a PitchBook assignment, updating management details on ~100 private company profiles a day
+- 🔍 Selected for a PitchBook assignment, updating management details on around 100 private company profiles a day
 
 **📈 Financial Analyst Intern** - RightPath Transformation, Pune *(Jan 2022 - Jun 2022)*
 
@@ -38,8 +38,8 @@ Corporate Finance & Valuation · Financial Statement Analysis · Asset Pricing �
 
 | | Project | What it is |
 |---|---|---|
-| 🌱 | [**The AI-ESG Paradox in Europe**](https://github.com/Suyashrch/ai-esg-paradox-europe) | MSc dissertation: do AI-driven ESG funds pay off, and what does the ESG-data industry cost in emissions? 3,917 European equity funds, 2019-2024 |
-| 🚬 | [**Altria Group (NYSE: MO) Equity Research**](https://github.com/Suyashrch/altria-equity-research) | Research report and 9-sheet valuation model, graded first-class (73%). **BUY, $68 target** |
+| 🌱 | [**The AI-ESG Paradox in Europe**](https://github.com/Suyashrch/ai-esg-paradox-europe) | MSc dissertation: do AI driven ESG funds pay off, and what does the ESG data industry cost in emissions? 3,917 European equity funds, 2019-2024 |
+| 🚬 | [**Altria Group (NYSE: MO) Equity Research**](https://github.com/Suyashrch/altria-equity-research) | Research report and 9 sheet valuation model, graded first class (73%). **BUY, $68 target** |
 | 🧀 | **Kerry Group (Euronext Dublin: KRZ)** *(in progress)* | Full valuation model on Bloomberg data: 2013-2025 statements, segments, peer comparables, WACC inputs and consensus estimates. Coming early 2027 |
 | 🚗 | **Mercedes-Benz Group (XETRA: MBG)** *(in progress)* | Full valuation model on Bloomberg data: 2013-2025 statements, segments, peer comparables, WACC inputs and consensus estimates. Coming early 2027 |
 
